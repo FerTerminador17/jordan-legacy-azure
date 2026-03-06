@@ -84,7 +84,7 @@ def db_query(query, params=None, is_select=False):
         return []
 
 # ==========================================================
-# 🖥️ INTERFACE
+# INTERFACE
 # ==========================================================
 st.set_page_config(page_title="Jordan Legacy", layout="wide")
 st.title("🏀 Michael Jordan: The Azure Legacy")
